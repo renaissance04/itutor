@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------- Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.venv/
+venv/
+env/
+ENV/
+.venv*/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.log
+
+# ---------------------------------------------------------------- local config & secrets
+# Never commit real credentials. Copy backend/.env.example -> backend/.env locally.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------------------------------------------------------------- local runtime data
+# SQLite dev database (demo accounts, per-account encrypted LLM keys, uploaded documents)
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+# User uploaded originals (runtime data)
+backend/uploads/
+
+# Downloaded local embedding model weights (see README "本地 Embedding 服务（可选）")
+backend/local_embedding/
+
+# ---------------------------------------------------------------- frontend / Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------------------------------------------------------------- OS / editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
